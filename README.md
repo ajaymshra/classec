@@ -35,7 +35,7 @@ ClassEc is a lightweight Go application that monitors your college timetable and
 
 ```bash
 # Clone the repository
-git clone https://github.com/Aj4y7/classec.git
+git clone https://github.com/ajaymshra/classec.git
 cd classec
 
 # Install dependencies
